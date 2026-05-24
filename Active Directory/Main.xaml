@@ -1,0 +1,398 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="Main" VisualBasic.Settings="{x:Null}" sap:VirtualizedContainerService.HintSize="1040,7711.333333333333" sap2010:WorkflowViewState.IdRef="ActivityBuilder_1" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:p="http://schemas.uipath.com/workflow/activities/activedirectorydomainservices" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:snm="clr-namespace:System.Net.Mail;assembly=System.Net.Mail" xmlns:ss="clr-namespace:System.Security;assembly=System.Private.CoreLib" xmlns:uas="clr-namespace:UiPath.ActiveDirectoryDomainServices.Service;assembly=UiPath.ActiveDirectoryDomainServices" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <TextExpression.NamespacesForImplementation>
+    <sco:Collection x:TypeArguments="x:String">
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>GlobalConstantsNamespace</x:String>
+      <x:String>System.Security</x:String>
+      <x:String>UiPath.ActiveDirectoryDomainServices.Core</x:String>
+      <x:String>UiPath.ActiveDirectoryDomainServices.Service</x:String>
+      <x:String>UiPath.ActiveDirectoryDomainServices.Activities</x:String>
+      <x:String>System.Reflection</x:String>
+      <x:String>System.Net</x:String>
+      <x:String>UiPath.ConnectionClient</x:String>
+      <x:String>UiPath.ConnectionClient.Contracts</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>System.Runtime.CompilerServices</x:String>
+      <x:String>UiPath.Mail</x:String>
+      <x:String>UiPath.Mail.IMAP.Activities</x:String>
+      <x:String>UiPath.Mail.Activities</x:String>
+      <x:String>System.ComponentModel</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>System.Xml.Serialization</x:String>
+      <x:String>System.Text.RegularExpressions</x:String>
+      <x:String>UiPath.Platform.ResourceHandling</x:String>
+    </sco:Collection>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <sco:Collection x:TypeArguments="AssemblyReference">
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>PresentationCore</AssemblyReference>
+      <AssemblyReference>PresentationFramework</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>System.Collections</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System.Data.Common</AssemblyReference>
+      <AssemblyReference>System.Data.DataSetExtensions</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Drawing.Common</AssemblyReference>
+      <AssemblyReference>System.Drawing.Primitives</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Net.Mail</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>System.Security.Permissions</AssemblyReference>
+      <AssemblyReference>System.Runtime.InteropServices</AssemblyReference>
+      <AssemblyReference>UiPath.ActiveDirectoryDomainServices</AssemblyReference>
+      <AssemblyReference>UiPath.ActiveDirectoryDomainServices.Activities</AssemblyReference>
+      <AssemblyReference>System.Reflection.DispatchProxy</AssemblyReference>
+      <AssemblyReference>System.Reflection.TypeExtensions</AssemblyReference>
+      <AssemblyReference>System.Reflection.Metadata</AssemblyReference>
+      <AssemblyReference>NPOI</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities.Design</AssemblyReference>
+      <AssemblyReference>System.Memory.Data</AssemblyReference>
+      <AssemblyReference>System.Console</AssemblyReference>
+      <AssemblyReference>System.Configuration.ConfigurationManager</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.Memory</AssemblyReference>
+      <AssemblyReference>System.Private.Uri</AssemblyReference>
+      <AssemblyReference>System.Net.Primitives</AssemblyReference>
+      <AssemblyReference>System.Net.HttpListener</AssemblyReference>
+      <AssemblyReference>System.Net.WebProxy</AssemblyReference>
+      <AssemblyReference>System.Net.NameResolution</AssemblyReference>
+      <AssemblyReference>System.Net.WebClient</AssemblyReference>
+      <AssemblyReference>System.Net.Requests</AssemblyReference>
+      <AssemblyReference>System.Net.ServicePoint</AssemblyReference>
+      <AssemblyReference>System.Net.WebHeaderCollection</AssemblyReference>
+      <AssemblyReference>ConnectionClient</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Mail.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Testing.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationCore</AssemblyReference>
+      <AssemblyReference>System.Linq.Expressions</AssemblyReference>
+      <AssemblyReference>System.Runtime.CompilerServices.VisualC</AssemblyReference>
+      <AssemblyReference>System.Runtime.CompilerServices.Unsafe</AssemblyReference>
+      <AssemblyReference>UiPath.Workflow</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities.Design</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities.ViewModels</AssemblyReference>
+      <AssemblyReference>UiPath.Mail</AssemblyReference>
+      <AssemblyReference>UiPath.Mail.Activities.Design</AssemblyReference>
+      <AssemblyReference>System.Collections.NonGeneric</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.EventBasedAsync</AssemblyReference>
+      <AssemblyReference>Microsoft.Win32.Primitives</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Primitives</AssemblyReference>
+      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>System.Private.Xml</AssemblyReference>
+      <AssemblyReference>System.Linq.Parallel</AssemblyReference>
+      <AssemblyReference>System.Collections.Immutable</AssemblyReference>
+      <AssemblyReference>System.Linq.Queryable</AssemblyReference>
+      <AssemblyReference>System.Text.RegularExpressions</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+    </sco:Collection>
+  </TextExpression.ReferencesForImplementation>
+  <Sequence DisplayName="Main Sequence" sap:VirtualizedContainerService.HintSize="724,7646.666666666667" sap2010:WorkflowViewState.IdRef="Sequence_1">
+    <Sequence.Variables>
+      <Variable x:TypeArguments="x:String" Name="us" />
+      <Variable x:TypeArguments="ss:SecureString" Name="pass" />
+      <Variable x:TypeArguments="x:String" Name="IP" />
+      <Variable x:TypeArguments="x:String" Name="IPout" />
+    </Sequence.Variables>
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <ui:GetRobotCredential AssetName="{x:Null}" TimeoutMS="{x:Null}" CacheStrategy="None" DisplayName="Get Credential" FolderPath="RPA" sap:VirtualizedContainerService.HintSize="662,144.66666666666666" sap2010:WorkflowViewState.IdRef="GetRobotCredential_1" Password="[pass]" Username="[us]" />
+    <ui:GetRobotAsset TimeoutMS="{x:Null}" AssetName="Project_IP" CacheStrategy="None" DisplayName="Get Asset" FolderPath="RPA" sap:VirtualizedContainerService.HintSize="662,144.66666666666666" sap2010:WorkflowViewState.IdRef="GetRobotAsset_1">
+      <ui:GetRobotAsset.Value>
+        <OutArgument x:TypeArguments="x:String">[IPout]</OutArgument>
+      </ui:GetRobotAsset.Value>
+    </ui:GetRobotAsset>
+    <p:ActiveDirectoryScope SecondaryActiveDirectoryServer="{x:Null}" SecondaryPassword="{x:Null}" SecondaryPort="{x:Null}" SecondaryUsername="{x:Null}" ActiveDirectoryServer="192.168.229.100" ConnectionType="LDAP" DisplayName="Active Directory Scope" sap:VirtualizedContainerService.HintSize="662,7166.666666666667" sap2010:WorkflowViewState.IdRef="ActiveDirectoryScope_1" Password="[pass]" Port="389" SecondaryConnectionType="LDAP" Username="[us]">
+      <p:ActiveDirectoryScope.Body>
+        <ActivityAction x:TypeArguments="uas:ActiveDirectoryService">
+          <ActivityAction.Argument>
+            <DelegateInArgument x:TypeArguments="uas:ActiveDirectoryService" Name="ActiveDirectoryScopeConnectionName" />
+          </ActivityAction.Argument>
+          <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="628,6818.666666666667" sap2010:WorkflowViewState.IdRef="Sequence_2">
+            <Sequence.Variables>
+              <Variable x:TypeArguments="x:Boolean" Name="out1" />
+              <Variable x:TypeArguments="x:Boolean" Name="existout" />
+              <Variable x:TypeArguments="scg:List(snm:MailMessage)" Name="mailout" />
+            </Sequence.Variables>
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+            <ui:GetIMAPMailMessages ClientName="{x:Null}" ClientVersion="{x:Null}" FilterExpression="{x:Null}" SecurePassword="{x:Null}" TimeoutMS="{x:Null}" UseOAuth="{x:Null}" DeleteMessages="False" DisplayName="Get IMAP Mail Messages" Email="ashvanthan.sr.2024.cse@rajalakshmi.edu.in" EnableSSL="True" FilterExpressionCharacterSet="US-ASCII" sap:VirtualizedContainerService.HintSize="586,25.333333333333332" sap2010:WorkflowViewState.IdRef="GetIMAPMailMessages_2" IgnoreCRL="False" MailFolder="Inbox" MarkAsRead="False" Messages="[mailout]" OnlyUnreadMessages="True" OrderByDate="NewestFirst" Password="iler qrps rzlh wrmn" Port="993" SecureConnection="Auto" Server="imap.gmail.com" Top="5" />
+            <ui:ForEach x:TypeArguments="snm:MailMessage" CurrentIndex="{x:Null}" DisplayName="For Each" sap:VirtualizedContainerService.HintSize="586,6666" sap2010:WorkflowViewState.IdRef="ForEach`1_1" Values="[mailout]">
+              <ui:ForEach.Body>
+                <ActivityAction x:TypeArguments="snm:MailMessage">
+                  <ActivityAction.Argument>
+                    <DelegateInArgument x:TypeArguments="snm:MailMessage" Name="currentItem" />
+                  </ActivityAction.Argument>
+                  <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="552,6476" sap2010:WorkflowViewState.IdRef="Sequence_5">
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                    <If Condition="[currentItem.Subject.ToLower.Contains(&quot;active directory&quot;) And currentItem.Subject.ToLower.Contains(&quot;create new user&quot;)]" sap:VirtualizedContainerService.HintSize="510,1250.6666666666667" sap2010:WorkflowViewState.IdRef="If_1">
+                      <If.Then>
+                        <Sequence sap:VirtualizedContainerService.HintSize="376,1066.6666666666667" sap2010:WorkflowViewState.IdRef="Sequence_3">
+                          <Sequence.Variables>
+                            <Variable x:TypeArguments="x:String" Name="Disting" />
+                            <Variable x:TypeArguments="x:Boolean" Name="existornot" />
+                          </Sequence.Variables>
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                          <p:CreateUser ConnectionClient="{x:Null}" ConnectionId="{x:Null}" Properties="{x:Null}" CommonName="[currentItem.Body.Split({Environment.NewLine}, StringSplitOptions.RemoveEmptyEntries).First(Function(x) x.StartsWith(&quot;DisplayName&quot;)).Split(&quot;:&quot;c)(1).Trim]" Connection="Auto" DisplayName="Create User" DistinguishedName="[Disting]" Enabled="True" sap:VirtualizedContainerService.HintSize="334,250" sap2010:WorkflowViewState.IdRef="CreateUser_2" InsideScope="True" Location="[currentItem.Body.Split({Environment.NewLine}, StringSplitOptions.RemoveEmptyEntries).&#xA;First(Function(x) x.StartsWith(&quot;OU&quot;)).Split(&quot;:&quot;c)(1).Trim]" Password="[currentItem.Body.Split({Environment.NewLine}, StringSplitOptions.RemoveEmptyEntries).&#xA;First(Function(x) x.StartsWith(&quot;Password&quot;)).Split(&quot;:&quot;c)(1).Trim]" SAMAccountName="[currentItem.Body.Split({Environment.NewLine}, StringSplitOptions.RemoveEmptyEntries).&#xA;First(Function(x) x.StartsWith(&quot;Username&quot;)).Split(&quot;:&quot;c)(1).Trim]" SecondConnection="Auto" UseConnectionService="True" />
+                          <ui:WriteTextFile File="{x:Null}" DisplayName="Write Text File" FileName="D:\Project\RPA\Report.txt" sap:VirtualizedContainerService.HintSize="334,136.66666666666666" sap2010:WorkflowViewState.IdRef="WriteTextFile_1" Text="[&quot;New User added and mail time&quot; + currentItem.Date.ToString]" />
+                          <p:SetUserExpirationDate ConnectionClient="{x:Null}" ConnectionId="{x:Null}" Connection="Auto" DisplayName="Set User Expiration Date" DistinguishedName="[Disting]" ExpirationDate="2026-07-01" sap:VirtualizedContainerService.HintSize="334,144.66666666666666" sap2010:WorkflowViewState.IdRef="SetUserExpirationDate_3" InsideScope="True" SecondConnection="Auto" UseConnectionService="True" />
+                          <p:SetUserStatus ConnectionClient="{x:Null}" ConnectionId="{x:Null}" Connection="Auto" DisplayName="Set User Status" DistinguishedName="[Disting]" sap:VirtualizedContainerService.HintSize="334,144" sap2010:WorkflowViewState.IdRef="SetUserStatus_1" InsideScope="True" SecondConnection="Auto" Status="Enabled" UseConnectionService="True" />
+                          <p:UserExists ConnectionClient="{x:Null}" ConnectionId="{x:Null}" Location="{x:Null}" CheckUserBy="CommonName" Connection="Primary" DisplayName="User Exists" Exists="[existornot]" sap:VirtualizedContainerService.HintSize="334,144" sap2010:WorkflowViewState.IdRef="UserExists_3" InsideScope="True" UseConnectionService="True" Value="[currentItem.Body.Split({Environment.NewLine}, StringSplitOptions.RemoveEmptyEntries).First(Function(x) x.StartsWith(&quot;DisplayName&quot;)).Split(&quot;:&quot;c)(1).Trim]" />
+                        </Sequence>
+                      </If.Then>
+                      <If.Else>
+                        <Sequence sap:VirtualizedContainerService.HintSize="300,81.33333333333333" sap2010:WorkflowViewState.IdRef="Sequence_4">
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                        </Sequence>
+                      </If.Else>
+                    </If>
+                    <If Condition="[currentItem.Subject.ToLower.Contains(&quot;active directory&quot;) And currentItem.Subject.ToLower.Contains(&quot;create new organization unit&quot;)]" sap:VirtualizedContainerService.HintSize="510,622.6666666666666" sap2010:WorkflowViewState.IdRef="If_3">
+                      <If.Then>
+                        <Sequence sap:VirtualizedContainerService.HintSize="426,438.6666666666667" sap2010:WorkflowViewState.IdRef="Sequence_8">
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                          <p:CreateOrganizationalUnit ConnectionClient="{x:Null}" ConnectionId="{x:Null}" DistinguishedName="{x:Null}" InsideScope="{x:Null}" Properties="{x:Null}" CommonName="[currentItem.Body.Split({Environment.NewLine}, StringSplitOptions.RemoveEmptyEntries).&#xA;Where(Function(x) x.ToLower.Contains(&quot;commonname&quot;)).First().&#xA;Split(&quot;:&quot;c)(1).Trim]" Connection="Auto" DisplayName="Create OU" sap:VirtualizedContainerService.HintSize="384,174.66666666666666" sap2010:WorkflowViewState.IdRef="CreateOrganizationalUnit_1" Location="[currentItem.Body.Split({Environment.NewLine}, StringSplitOptions.RemoveEmptyEntries).&#xA;Where(Function(x) x.ToLower.StartsWith(&quot;ou&quot;)).First().&#xA;Split(&quot;:&quot;c)(1).Trim]" SecondConnection="Auto" UseConnectionService="True" />
+                          <ui:WriteTextFile File="{x:Null}" DisplayName="Write Text File" FileName="D:\Project\RPA\Stauts.txt" sap:VirtualizedContainerService.HintSize="384,136.66666666666666" sap2010:WorkflowViewState.IdRef="WriteTextFile_2" Text="[&quot;The new OU has created&quot; + currentItem.Date.ToString]" />
+                        </Sequence>
+                      </If.Then>
+                      <If.Else>
+                        <Sequence sap2010:WorkflowViewState.IdRef="Sequence_9" />
+                      </If.Else>
+                    </If>
+                    <If Condition="[currentItem.Subject.ToLower.Contains(&quot;active directory&quot;) And currentItem.Subject.ToLower.Contains(&quot;delete user&quot;)]" sap:VirtualizedContainerService.HintSize="510,665.3333333333334" sap2010:WorkflowViewState.IdRef="If_4">
+                      <If.Then>
+                        <Sequence sap:VirtualizedContainerService.HintSize="476,481.3333333333333" sap2010:WorkflowViewState.IdRef="Sequence_10">
+                          <Sequence.Variables>
+                            <Variable x:TypeArguments="x:String" Name="dn" />
+                          </Sequence.Variables>
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                          <Assign sap:VirtualizedContainerService.HintSize="434,85.33333333333333" sap2010:WorkflowViewState.IdRef="Assign_1">
+                            <Assign.To>
+                              <OutArgument x:TypeArguments="x:String">[dn]</OutArgument>
+                            </Assign.To>
+                            <Assign.Value>
+                              <InArgument x:TypeArguments="x:String">[currentItem.Body.Split(New String(){"DistinguishedName:"},StringSplitOptions.None)(1).Trim().Replace(Chr(13),"").Replace(Chr(10),"").Replace("&amp;nbsp;"," ").Trim()]</InArgument>
+                            </Assign.Value>
+                          </Assign>
+                          <p:DeleteUser ConnectionClient="{x:Null}" ConnectionId="{x:Null}" Connection="Auto" DisplayName="Delete User" DistinguishedName="[dn]" sap:VirtualizedContainerService.HintSize="434,92" sap2010:WorkflowViewState.IdRef="DeleteUser_1" InsideScope="True" Recursive="False" SecondConnection="Auto" UseConnectionService="True" />
+                          <ui:WriteTextFile File="{x:Null}" DisplayName="Write Text File" FileName="D:\Project\RPA\Stauts.txt" sap:VirtualizedContainerService.HintSize="434,136.66666666666666" sap2010:WorkflowViewState.IdRef="WriteTextFile_3" Text="[&quot;The uaer has been deleted&quot; + currentItem.Date.ToString]" />
+                        </Sequence>
+                      </If.Then>
+                      <If.Else>
+                        <Sequence sap2010:WorkflowViewState.IdRef="Sequence_11" />
+                      </If.Else>
+                    </If>
+                    <If Condition="[currentItem.Subject.ToLower.Contains(&quot;active directory&quot;) And currentItem.Subject.ToLower.Contains(&quot;validate user credential&quot;)]" sap:VirtualizedContainerService.HintSize="510,1087.3333333333333" sap2010:WorkflowViewState.IdRef="If_5">
+                      <If.Then>
+                        <Sequence sap:VirtualizedContainerService.HintSize="452,903.3333333333334" sap2010:WorkflowViewState.IdRef="Sequence_12">
+                          <Sequence.Variables>
+                            <Variable x:TypeArguments="x:Boolean" Name="validuser" />
+                          </Sequence.Variables>
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                          <p:ValidateUserCredentials ConnectionClient="{x:Null}" ConnectionId="{x:Null}" SecurePassword="{x:Null}" Connection="Primary" DisplayName="Validate User Credentials" sap:VirtualizedContainerService.HintSize="410,144" sap2010:WorkflowViewState.IdRef="ValidateUserCredentials_1" InsideScope="True" IsValid="[validuser]" Password="Achu2006$" UseConnectionService="True" User="SAMAccountName" Value="[currentItem.Body.Split({Environment.NewLine}, StringSplitOptions.RemoveEmptyEntries).&#xA;Where(Function(x) x.ToLower.Contains(&quot;samaccountname&quot;)).First().&#xA;Split(&quot;:&quot;c)(1).Trim]" />
+                          <If Condition="[validuser = True]" sap:VirtualizedContainerService.HintSize="410,632" sap2010:WorkflowViewState.IdRef="If_9">
+                            <If.Then>
+                              <Sequence sap:VirtualizedContainerService.HintSize="376,224" sap2010:WorkflowViewState.IdRef="Sequence_20">
+                                <sap:WorkflowViewStateService.ViewState>
+                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                  </scg:Dictionary>
+                                </sap:WorkflowViewStateService.ViewState>
+                                <ui:WriteTextFile File="{x:Null}" DisplayName="Write Text File" FileName="D:\Project\RPA\Stauts.txt" sap:VirtualizedContainerService.HintSize="334,136.66666666666666" sap2010:WorkflowViewState.IdRef="WriteTextFile_4" Text="[&quot;The uaser validity is verified&quot; + currentItem.Date.ToString]" />
+                              </Sequence>
+                            </If.Then>
+                            <If.Else>
+                              <Sequence sap:VirtualizedContainerService.HintSize="376,224" sap2010:WorkflowViewState.IdRef="Sequence_21">
+                                <sap:WorkflowViewStateService.ViewState>
+                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                  </scg:Dictionary>
+                                </sap:WorkflowViewStateService.ViewState>
+                                <ui:WriteTextFile File="{x:Null}" DisplayName="Write Text File" FileName="D:\Project\RPA\Stauts.txt" sap:VirtualizedContainerService.HintSize="334,136.66666666666666" sap2010:WorkflowViewState.IdRef="WriteTextFile_5" Text="[&quot;The user validity is not verified&quot; + currentItem.Date.ToString]" />
+                              </Sequence>
+                            </If.Else>
+                          </If>
+                        </Sequence>
+                      </If.Then>
+                      <If.Else>
+                        <Sequence sap2010:WorkflowViewState.IdRef="Sequence_13" />
+                      </If.Else>
+                    </If>
+                    <If Condition="[currentItem.Subject.ToLower.Contains(&quot;active directory&quot;) And currentItem.Subject.ToLower.Contains(&quot;change status disable&quot;)]" sap:VirtualizedContainerService.HintSize="510,717.3333333333334" sap2010:WorkflowViewState.IdRef="If_6">
+                      <If.Then>
+                        <Sequence sap:VirtualizedContainerService.HintSize="476,533.3333333333334" sap2010:WorkflowViewState.IdRef="Sequence_14">
+                          <Sequence.Variables>
+                            <Variable x:TypeArguments="x:String" Name="dt" />
+                          </Sequence.Variables>
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                          <Assign sap:VirtualizedContainerService.HintSize="434,85.33333333333333" sap2010:WorkflowViewState.IdRef="Assign_2">
+                            <Assign.To>
+                              <OutArgument x:TypeArguments="x:String">[dt]</OutArgument>
+                            </Assign.To>
+                            <Assign.Value>
+                              <InArgument x:TypeArguments="x:String">[currentItem.Body.Split(New String(){"DistinguishedName:"},StringSplitOptions.None)(1).Trim().Replace(Chr(13),"").Replace(Chr(10),"").Replace("&amp;nbsp;"," ").Trim()]</InArgument>
+                            </Assign.Value>
+                          </Assign>
+                          <p:SetUserStatus ConnectionClient="{x:Null}" ConnectionId="{x:Null}" Connection="Auto" DisplayName="Set User Status" DistinguishedName="[dt]" sap:VirtualizedContainerService.HintSize="434,144" sap2010:WorkflowViewState.IdRef="SetUserStatus_2" InsideScope="True" SecondConnection="Auto" Status="Disabled" UseConnectionService="True" />
+                          <ui:WriteTextFile File="{x:Null}" DisplayName="Write Text File" FileName="D:\Project\RPA\Stauts.txt" sap:VirtualizedContainerService.HintSize="434,136.66666666666666" sap2010:WorkflowViewState.IdRef="WriteTextFile_11" Text="The User status is Disabled" />
+                        </Sequence>
+                      </If.Then>
+                      <If.Else>
+                        <Sequence sap:VirtualizedContainerService.HintSize="300,81.33333333333333" sap2010:WorkflowViewState.IdRef="Sequence_15">
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                        </Sequence>
+                      </If.Else>
+                    </If>
+                    <If Condition="[currentItem.Subject.ToLower.Contains(&quot;active directory&quot;) And currentItem.Subject.ToLower.Contains(&quot;change password&quot;)]" sap:VirtualizedContainerService.HintSize="510,718" sap2010:WorkflowViewState.IdRef="If_7">
+                      <If.Then>
+                        <Sequence sap:VirtualizedContainerService.HintSize="476,534" sap2010:WorkflowViewState.IdRef="Sequence_16">
+                          <Sequence.Variables>
+                            <Variable x:TypeArguments="x:String" Name="dn" />
+                          </Sequence.Variables>
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                          <Assign sap:VirtualizedContainerService.HintSize="434,85.33333333333333" sap2010:WorkflowViewState.IdRef="Assign_3">
+                            <Assign.To>
+                              <OutArgument x:TypeArguments="x:String">[dn]</OutArgument>
+                            </Assign.To>
+                            <Assign.Value>
+                              <InArgument x:TypeArguments="x:String">[currentItem.Body.Split(New String(){"DistinguishedName:"},StringSplitOptions.None)(1).Trim().Replace(Chr(13),"").Replace(Chr(10),"").Replace("&amp;nbsp;"," ").Trim()]</InArgument>
+                            </Assign.Value>
+                          </Assign>
+                          <p:ChangeUserPassword ConnectionClient="{x:Null}" ConnectionId="{x:Null}" Connection="Auto" DisplayName="Change User Password" DistinguishedName="[dn]" sap:VirtualizedContainerService.HintSize="434,144.66666666666666" sap2010:WorkflowViewState.IdRef="ChangeUserPassword_1" InsideScope="True" Password="[currentItem.Body.Split({Environment.NewLine}, StringSplitOptions.RemoveEmptyEntries).&#xA;Where(Function(x) x.ToLower.Contains(&quot;password&quot;)).&#xA;First.Split(&quot;:&quot;c)(1).Trim]" SecondConnection="Auto" UseConnectionService="True" />
+                          <ui:WriteTextFile File="{x:Null}" DisplayName="Write Text File" FileName="D:\Project\RPA\Stauts.txt" sap:VirtualizedContainerService.HintSize="434,136.66666666666666" sap2010:WorkflowViewState.IdRef="WriteTextFile_9" Text="Password has been changed" />
+                        </Sequence>
+                      </If.Then>
+                      <If.Else>
+                        <Sequence sap2010:WorkflowViewState.IdRef="Sequence_17" />
+                      </If.Else>
+                    </If>
+                    <If Condition="[currentItem.Subject.ToLower.Contains(&quot;active directory&quot;) And currentItem.Subject.ToLower.Contains(&quot;check user exist&quot;)]" sap:VirtualizedContainerService.HintSize="510,1087.3333333333333" sap2010:WorkflowViewState.IdRef="If_8">
+                      <If.Then>
+                        <Sequence sap:VirtualizedContainerService.HintSize="452,903.3333333333334" sap2010:WorkflowViewState.IdRef="Sequence_18">
+                          <Sequence.Variables>
+                            <Variable x:TypeArguments="x:Boolean" Name="outputbo" />
+                          </Sequence.Variables>
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                          <p:UserExists ConnectionClient="{x:Null}" ConnectionId="{x:Null}" Location="{x:Null}" CheckUserBy="SAMAccountName" Connection="Primary" DisplayName="User Exists" Exists="[outputbo]" sap:VirtualizedContainerService.HintSize="410,144" sap2010:WorkflowViewState.IdRef="UserExists_4" InsideScope="True" UseConnectionService="True" Value="[currentItem.Body.Split({Environment.NewLine}, StringSplitOptions.RemoveEmptyEntries).&#xA;Where(Function(x) x.ToLower.Contains(&quot;samaccountname&quot;)).&#xA;First.Split(&quot;:&quot;c)(1).Trim]" />
+                          <If Condition="[outputbo = True]" sap:VirtualizedContainerService.HintSize="410,632" sap2010:WorkflowViewState.IdRef="If_10">
+                            <If.Then>
+                              <Sequence sap:VirtualizedContainerService.HintSize="376,224" sap2010:WorkflowViewState.IdRef="Sequence_22">
+                                <sap:WorkflowViewStateService.ViewState>
+                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                  </scg:Dictionary>
+                                </sap:WorkflowViewStateService.ViewState>
+                                <ui:WriteTextFile File="{x:Null}" DisplayName="Write Text File" FileName="D:\Project\RPA\Stauts.txt" sap:VirtualizedContainerService.HintSize="334,136.66666666666666" sap2010:WorkflowViewState.IdRef="WriteTextFile_8" Text="User existance is verified and present" />
+                              </Sequence>
+                            </If.Then>
+                            <If.Else>
+                              <Sequence sap:VirtualizedContainerService.HintSize="376,224" sap2010:WorkflowViewState.IdRef="Sequence_23">
+                                <sap:WorkflowViewStateService.ViewState>
+                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                  </scg:Dictionary>
+                                </sap:WorkflowViewStateService.ViewState>
+                                <ui:WriteTextFile File="{x:Null}" DisplayName="Write Text File" FileName="D:\Project\RPA\Stauts.txt" sap:VirtualizedContainerService.HintSize="334,136.66666666666666" sap2010:WorkflowViewState.IdRef="WriteTextFile_10" Text="User existance is verified and not present" />
+                              </Sequence>
+                            </If.Else>
+                          </If>
+                        </Sequence>
+                      </If.Then>
+                      <If.Else>
+                        <Sequence sap2010:WorkflowViewState.IdRef="Sequence_19" />
+                      </If.Else>
+                    </If>
+                  </Sequence>
+                </ActivityAction>
+              </ui:ForEach.Body>
+            </ui:ForEach>
+          </Sequence>
+        </ActivityAction>
+      </p:ActiveDirectoryScope.Body>
+    </p:ActiveDirectoryScope>
+  </Sequence>
+</Activity>
